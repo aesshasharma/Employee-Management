@@ -1,4 +1,3 @@
-
 from fastapi import FastAPI
 from route.route import router
 
